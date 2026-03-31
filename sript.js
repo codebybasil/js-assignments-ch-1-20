@@ -1,7 +1,7 @@
 // CHAPTER 1: ALERTS
 
 // Question # 1
-// alert("Hello, Shariq!")
+// alert("Hello, Basil!")
 
 // Question # 2
 // alert("Error! Please enter a valid password")
@@ -27,14 +27,14 @@
 // var username
 
 // Question # 2
-// var myName = "Shariq Ali"
+// var myName = "Basil Ali"
 
 // Question # 3
 // var message = "Hello World"
 // alert(message)
 
 // Question # 4
-// var studentName = "Shariq Ali"
+// var studentName = "Basil Ali"
 // var studentAge = "18 years old"
 // var course = "Web and Mobile App Development"
 // alert(studentName)
@@ -46,7 +46,7 @@
 // alert(pizza)
 
 // Question # 6
-// var email = "shariq3072007@gmail.com"
+// var email = "Basil3072007@gmail.com"
 // alert("My email address is " + email)
 
 // Question # 7
@@ -76,7 +76,7 @@
 // console.log("My birth year is " + birthYear + "Data type of my declared variable is number")
 
 // Question # 4
-// var visitorsName = "Shariq Ali"
+// var visitorsName = "Basil Ali"
 // var prodrctTitle = "T-shirt(s)"
 // var quantity = 5
 // console.log(visitorsName + " ordered " + quantity + " " + prodrctTitle + " on XYZ Clothing store.")
@@ -421,7 +421,7 @@
 
 // Question # 5
 // var userPassword = prompt("Enter your password")
-// var correctPassword = "shariq123"
+// var correctPassword = "Basil123"
 // if (userPassword.length == 0) {
 //     console.log("Please enter a password")
 // } else if (userPassword == correctPassword) {
